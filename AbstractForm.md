@@ -111,8 +111,10 @@ AbstractForm supports nested properties. Fields that edit nested properties must
 
 ## Cross-field validation
 
-AbstractForm (or technically speaking MBeanFieldGroup which it uses behind the scenes) supports cross-field validation. Both JSR 303 style bean level validators and a programmatic validators are supported.
+AbstractForm supports [Cross-Field-Validation](Cross-Field-Validation). See the referred page for more details.
 
 
+
+ 
 
 
