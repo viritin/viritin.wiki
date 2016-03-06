@@ -1,0 +1,1 @@
+*This is Viritin wiki, the main source for Viritin documentation. If you find a typo or a larger place for enhancements, don't hesitate to do the change yourself. Thanks for your contributions!*
