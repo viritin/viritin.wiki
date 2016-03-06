@@ -6,8 +6,6 @@ See the sidebar (and update if you create pages) for sub-pages. Currently this i
 
 To start using Viritin, you'll need to add its dependency to project, nothing else. Viritin does not use GWT extensions, so even re-compiling (or creating) a widgetset is not necessary. You can get the fresh Maven/Ivy/Gradle coordinates from the [Vaadin Directory](https://vaadin.com/directory).
 
-## Usage examples
-
 ## Online demo/usage examples
 
 There is no Sampler like online demo for this add-on, but there are though many demo apps that contain helpful usage examples. Some of them listed here:
