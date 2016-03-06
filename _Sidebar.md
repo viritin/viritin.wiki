@@ -1,3 +1,5 @@
-[Download](https://vaadin.com/directory)
+[Download Viritin](https://vaadin.com/directory#!addon/viritin)
+
+Documentation:
 
 * [Lazy loading in Viritin](Lazy-loading-in-Viritin)
