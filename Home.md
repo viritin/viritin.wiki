@@ -6,7 +6,7 @@ See the sidebar (and update if you create pages) for sub-pages. Currently this i
 
 To start using Viritin, you'll need to add its dependency to project, nothing else. Viritin does not use GWT extensions, so even re-compiling (or creating) a widgetset is not necessary. You can get the fresh Maven/Ivy/Gradle coordinates from the [Vaadin Directory](https://vaadin.com/directory).
 
-## Online demo/usage examples
+## Online demo
 
 There is no Sampler like online demo for this add-on, but there are though many demo apps that contain helpful usage examples. Some of them listed here:
 
@@ -15,3 +15,12 @@ There is no Sampler like online demo for this add-on, but there are though many 
  * [Spring Data + Vaadin UI example](https://github.com/mstahv/spring-data-vaadin-crud)
  * Another [Java EE app example](https://github.com/mstahv/jpa-addressbook) - contains JPA usage examples for ManyToMany (MultiSelectTable) and ElementCollection (InlineEditableCollection).
  * Invoicing example [Java EE app](https://github.com/mstahv/jpa-invoicer) - contains JPA usage examples ElementCollection (InlineEditableCollection), LazyComboBox, DownloadButton.
+
+## Usage examples
+
+Run the following mvn command to start a small application
+(http://localhost:9998) with all usage examples under `org.vaadin.viritin.it`.
+
+```
+mvn -e exec:java -Dexec.mainClass="org.vaadin.viritin.it.UiRunner" -Dexec.classpathScope=test
+```
