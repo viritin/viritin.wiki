@@ -75,3 +75,6 @@ And the lambda version of the above:
         (firstRow, filter) -> return service.findPersons(filter, firstRow, LazyList.DEFAULT_PAGE_SIZE), 
         filter -> return service.countPersons(filter)
     ).setCaptionGenerator(p -> return p.getFirstName() + " " + p.getLastName());
+
+### Non-lowercase filter string
+LazyComboBox by default (like core Vaadin always) lowercases the filter string. This can be avoided by calling setUseRawFilter(true).
