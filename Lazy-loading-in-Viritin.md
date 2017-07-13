@@ -72,9 +72,9 @@ Lazy loading in the LazyComboBox works with similar principles as with MTable. T
 And the lambda version of the above:
 
     final LazyComboBox<Person> cb = new LazyComboBox(Person.class, 
-        (firstRow, filter) -> return service.findPersons(filter, firstRow, LazyList.DEFAULT_PAGE_SIZE), 
-        filter -> return service.countPersons(filter)
-    ).setCaptionGenerator(p -> return p.getFirstName() + " " + p.getLastName());
+        (firstRow, filter) -> service.findPersons(filter, firstRow, LazyList.DEFAULT_PAGE_SIZE), 
+        filter -> service.countPersons(filter)
+    ).setCaptionGenerator(p -> p.getFirstName() + " " + p.getLastName());
 
 ### Non-lowercase filter string
 LazyComboBox by default (like core Vaadin always) lowercases the filter string. This can be avoided by calling setUseRawFilter(true).
